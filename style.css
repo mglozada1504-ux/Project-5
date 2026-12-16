@@ -1,0 +1,99 @@
+body{
+    background-color: #131B2B;
+}
+
+
+.mi{
+    text-align:center;
+    color:white;
+    background-color:#5B91A3;
+    padding:5px;
+    border-radius:50px;
+    margin:10px;
+    margin-top:20px;
+    box-sizing:border-box;
+    min-height:100vh;
+    margin-bottom:20px;
+    text-shadow: 5px 5px 10px black;
+    
+
+    
+}
+   
+hr{
+    color:white;
+}
+
+h2{
+    text-align:center;
+}
+
+p{
+    text-align:center;
+}
+
+.about{
+    text-align:left;
+    background-color:transparent;
+    padding:10px;
+    margin-top:2px;
+    margin-bottom:2px;
+    border-radius:8px;
+    border:5px solid white;
+    box-shadow: 3px 3px 5px gray;
+    
+}
+
+.about h2{
+    text-align:left;
+    color:#131B2B;
+}
+
+.about p{
+    text-align:left;
+    margin-bottom:5px;
+    line-height:1.5;
+}
+
+.hobbies h2{
+    text-align:left;
+    color:#131B2B;
+}
+
+.hobbies ul li{
+    text-align:left;
+    margin-bottom:5px;
+}
+
+.things h2{
+    text-align:left;
+    color:#131B2B;
+}
+
+.things ol li{
+    text-align:left;
+    margin-bottom:5px;
+}
+
+.me h2{
+    text-align:left;
+    color:#131B2B;
+}
+
+.me p{
+    text-align:left;
+}
+
+.never{
+    background-color:#131B2B;
+    padding:5px;
+    border-radius:8px;
+    box-shadow: 3px 3px 5px gray;
+}
+.never p{
+    text-align:center;
+}
+
+.thank p{
+    text-align:center;
+}
